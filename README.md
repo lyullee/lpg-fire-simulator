@@ -4,6 +4,14 @@ Korean Streamlit and Tkinter interfaces for time-dependent LPG tank pressure,
 temperature, liquid inventory and pressure-relief comparison under fire exposure.
 Tank and valve defaults are synthetic examples, not manufacturer specifications.
 
+<!-- readme-navigation:start -->
+**On this page**
+
+- **Scope** · [Publication scope](#publication-scope)
+- **Getting started** · [Install and run](#install-and-run)
+- **License and citation** · [Rights](#rights)
+<!-- readme-navigation:end -->
+
 ## Install and run
 
 Python 3.12 or later:
